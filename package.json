@@ -1,0 +1,28 @@
+{
+  "name": "sera-token-efficient-serialization",
+  "version": "0.1.0",
+  "description": "Semantic-Efficient Representation Architecture - A custom token-efficient serialization format for LLM systems",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "benchmark": "node benchmarks/benchmark.js",
+    "example": "node examples/basic-usage.js",
+    "compare": "node examples/deepseek-comparison.js",
+    "api-demo": "node examples/api-integration.js",
+    "test-key": "node examples/test-api-key.js"
+  },
+  "keywords": [
+    "serialization",
+    "token-optimization",
+    "llm",
+    "compression",
+    "multi-agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "tiktoken": "^1.0.17"
+  },
+  "devDependencies": {}
+}

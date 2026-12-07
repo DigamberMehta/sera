@@ -1,0 +1,14 @@
+node_modules/
+.DS_Store
+*.log
+.env
+.vscode/
+dist/
+build/
+coverage/
+.nyc_output/
+*.tmp
+
+# Ignore generated comparison results
+API_COMPARISON_RESULTS.txt
+DEBUG_RAW_API_RESPONSE.txt
